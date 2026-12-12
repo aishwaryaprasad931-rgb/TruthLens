@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruthLens | News Verification</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">
+        <span class="logo-icon">◈</span> TruthLens
+    </a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#analyzer">Analyze News</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">☀</button>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-badge">✦ SMART NEWS VERIFICATION</div>
+
+        <h1>Don't Just Read News.<br>
+            <span>Verify the Truth.</span>
+        </h1>
+
+        <p>
+            Identify misleading information, examine suspicious claims
+            and make informed decisions before sharing news.
+        </p>
+
+        <a href="#analyzer" class="primary-btn">
+            Verify News Now <span>→</span>
+        </a>
+
+        <div class="hero-stats">
+            <div>
+                <h3>AI</h3>
+                <p>Assisted Analysis</p>
+            </div>
+            <div>
+                <h3>24/7</h3>
+                <p>Accessible Platform</p>
+            </div>
+            <div>
+                <h3>4</h3>
+                <p>Analysis Outcomes</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="analyzer-section" id="analyzer">
+        <div class="section-heading">
+            <span>NEWS ANALYZER</span>
+            <h2>Check Before You Share.</h2>
+            <p>Paste a headline, news content or article URL below.</p>
+        </div>
+
+        <div class="analyzer-card">
+            <label for="newsInput">News content or headline</label>
+
+            <textarea id="newsInput"
+                placeholder="Paste a news headline or article content here..."
+                rows="6"></textarea>
+
+            <div class="input-footer">
+                <span id="charCount">0 characters</span>
+                <button id="clearBtn" class="clear-btn">Clear</button>
+            </div>
+
+            <label for="urlInput">Article URL (optional)</label>
+            <input type="url" id="urlInput"
+                placeholder="https://example.com/news">
+
+            <button id="analyzeBtn" class="analyze-btn">
+                <span>◈</span> Analyze News
+            </button>
+
+            <p class="disclaimer">
+                ⚠ Results are preliminary automated assessments,
+                not proof of factual accuracy.
+            </p>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Analyzing news content...</p>
+        </div>
+
+        <div id="resultSection" class="result-card hidden">
+            <div class="result-top">
+                <div>
+                    <span class="result-label">ANALYSIS RESULT</span>
+                    <h2 id="resultStatus">Unverified</h2>
+                </div>
+                <div class="score-circle" id="scoreCircle">
+                    <span id="score">0</span>
+                    <small>/100</small>
+                </div>
+            </div>
+
+            <p id="resultSummary"></p>
+
+            <div class="result-details">
+                <h3>Analysis Breakdown</h3>
+                <ul id="analysisList"></ul>
+            </div>
+
+            <div class="result-note">
+                <strong>Important:</strong>
+                This result is based on text patterns and heuristic
+                checks. It does not establish whether a claim is true.
+                Verify important claims using reliable sources.
+            </div>
+        </div>
+    </section>
+
+    <section class="history-section">
+        <div class="history-heading">
+            <div>
+                <span>YOUR ACTIVITY</span>
+                <h2>Recent Analyses</h2>
+            </div>
+            <button id="clearHistory" class="clear-btn">Clear History</button>
+        </div>
+
+        <div id="historyList" class="history-list">
+            <p class="empty-history">No analyses yet. Start by checking a news article.</p>
+        </div>
+    </section>
+
+    <section class="features-section" id="about">
+        <div class="section-heading">
+            <span>WHY TRUTHLENS?</span>
+            <h2>Think Critically. Share Responsibly.</h2>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">◈</div>
+                <h3>Smart Analysis</h3>
+                <p>Identify suspicious language and patterns in submitted news content.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">◎</div>
+                <h3>Credibility Insights</h3>
+                <p>Understand the factors contributing to a preliminary assessment.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">◷</div>
+                <h3>Analysis History</h3>
+                <p>Access your previous analyses whenever you need them.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <a href="#" class="logo">◈ TruthLens</a>
+    <p>Think Before You Believe. Verify Before You Share.</p>
+    <small>© 2026 TruthLens. Built with HTML, CSS & JavaScript.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
